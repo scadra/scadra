@@ -11,4 +11,13 @@ I build security tools, and the bridges that let AI agents use them safely.
 
 **Open source contributions**
 
-[Supabase](https://github.com/search?q=author%3Ascadra+type%3Apr+org%3Asupabase&type=pullrequests) · [Mozilla UniFFI](https://github.com/search?q=author%3Ascadra+type%3Apr+repo%3Amozilla%2Funiffi-rs&type=pullrequests) · [Temporal](https://github.com/search?q=author%3Ascadra+type%3Apr+org%3Atemporalio&type=pullrequests) · [Zed](https://github.com/search?q=author%3Ascadra+type%3Apr+org%3Azed-industries&type=pullrequests) · [PowerSync](https://github.com/search?q=author%3Ascadra+type%3Apr+org%3Apowersync-ja&type=pullrequests) · [Rerun](https://github.com/search?q=author%3Ascadra+type%3Apr+org%3Arerun-io&type=pullrequests) · [OpenInference](https://github.com/search?q=author%3Ascadra+type%3Apr+org%3AArize-ai&type=pullrequests) · [CodeClarity](https://github.com/search?q=author%3Ascadra+type%3Apr+org%3ACodeClarityCE&type=pullrequests)
+<p>
+<a href="https://github.com/search?q=author%3Ascadra+type%3Apr+org%3Asupabase&type=pullrequests"><img src="https://github.com/supabase.png?size=96" width="44" height="44" alt="Supabase" title="Supabase"></a>&nbsp;
+<a href="https://github.com/search?q=author%3Ascadra+type%3Apr+repo%3Amozilla%2Funiffi-rs&type=pullrequests"><img src="https://github.com/mozilla.png?size=96" width="44" height="44" alt="Mozilla UniFFI" title="Mozilla UniFFI"></a>&nbsp;
+<a href="https://github.com/search?q=author%3Ascadra+type%3Apr+org%3Atemporalio&type=pullrequests"><img src="https://github.com/temporalio.png?size=96" width="44" height="44" alt="Temporal" title="Temporal"></a>&nbsp;
+<a href="https://github.com/search?q=author%3Ascadra+type%3Apr+org%3Azed-industries&type=pullrequests"><img src="https://github.com/zed-industries.png?size=96" width="44" height="44" alt="Zed" title="Zed"></a>&nbsp;
+<a href="https://github.com/search?q=author%3Ascadra+type%3Apr+org%3Apowersync-ja&type=pullrequests"><img src="https://github.com/powersync-ja.png?size=96" width="44" height="44" alt="PowerSync" title="PowerSync"></a>&nbsp;
+<a href="https://github.com/search?q=author%3Ascadra+type%3Apr+org%3Arerun-io&type=pullrequests"><img src="https://github.com/rerun-io.png?size=96" width="44" height="44" alt="Rerun" title="Rerun"></a>&nbsp;
+<a href="https://github.com/search?q=author%3Ascadra+type%3Apr+org%3AArize-ai&type=pullrequests"><img src="https://github.com/Arize-ai.png?size=96" width="44" height="44" alt="OpenInference (Arize)" title="OpenInference (Arize)"></a>&nbsp;
+<a href="https://github.com/search?q=author%3Ascadra+type%3Apr+org%3ACodeClarityCE&type=pullrequests"><img src="https://github.com/CodeClarityCE.png?size=96" width="44" height="44" alt="CodeClarity" title="CodeClarity"></a>
+</p>
