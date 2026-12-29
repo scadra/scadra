@@ -1,8 +1,8 @@
 ### Hey, I'm scadra 👋
 
-<a href="https://www.passbolt.com/"><img src="https://github.com/passbolt.png?size=96" width="28" height="28" align="center" alt="Passbolt"></a> Senior software developer & AI at **[Passbolt](https://www.passbolt.com/)**: top contributor of the [Windows app](https://github.com/passbolt/passbolt-windows), 1,800+ commits with the [browser extension](https://github.com/passbolt/passbolt_browser_extension) and [styleguide](https://github.com/passbolt/passbolt_styleguide)
+<a href="https://www.passbolt.com/"><img src="https://github.com/passbolt.png?size=96" width="20" height="20" align="absmiddle" alt="Passbolt"></a> Senior software developer & AI at **[Passbolt](https://www.passbolt.com/)**: top contributor of the [Windows app](https://github.com/passbolt/passbolt-windows), 1,800+ commits with the [browser extension](https://github.com/passbolt/passbolt_browser_extension) and [styleguide](https://github.com/passbolt/passbolt_styleguide)
 
-<a href="https://switch-case.io/"><img src="switch-case.svg" width="28" height="28" align="center" alt="Switch-case"></a> Senior ML engineer at **[Switch-case](https://switch-case.io/)**
+<a href="https://switch-case.io/"><img src="switch-case.svg" width="20" height="20" align="absmiddle" alt="Switch-case"></a> Senior ML engineer at **[Switch-case](https://switch-case.io/)**
 
 I build security tools, and the bridges that let AI agents use them safely.
 
