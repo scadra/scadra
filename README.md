@@ -9,6 +9,7 @@ I build security tools, and the bridges that let AI agents use them safely.
 **Built from scratch**
 - [passbolt-mcp](https://github.com/scadra/passbolt-mcp): Passbolt for AI agents
 - [passbolt-tauri](https://github.com/scadra/passbolt-tauri): a desktop app for Passbolt
+- [passbolt-n8n](https://github.com/scadra/passbolt-n8n): Passbolt in your n8n workflows
 - [passbolt-rust-sdk](https://github.com/scadra/passbolt-rust-sdk): one Rust core, many languages
 - [CodeClarity MCP](https://github.com/CodeClarityCE/service-mcp): ask an AI about your vulnerabilities
 
