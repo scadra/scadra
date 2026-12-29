@@ -1,6 +1,6 @@
 # Hey, I'm scadra 👋
 
-Senior software developer & AI at **Passbolt** 🔐, senior ML engineer at **Switch** 🧠.
+Senior software developer & AI at **Passbolt** 🔐, senior ML engineer at **[Switch-case](https://switch-case.io/)** 🧠.
 I build security tools, and the bridges that let AI agents use them safely.
 
 ### 🛠️ Built from scratch
