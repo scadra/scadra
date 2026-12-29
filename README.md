@@ -7,6 +7,7 @@ I build security tools, and the bridges that let AI agents use them safely.
 - **[CodeClarity MCP](https://github.com/CodeClarityCE/service-mcp)**: ask your AI assistant about your
   vulnerabilities, licenses and SBOM. Read-only.
 - **[passbolt-mcp](https://github.com/scadra/passbolt-mcp)**: lets AI agents work with Passbolt, through an account of their own.
+- **[passbolt-tauri](https://github.com/scadra/passbolt-tauri)**: a Passbolt desktop app for macOS, Windows and Linux, with Tauri v2 and a Rust core.
 - **[passbolt-rust-sdk](https://github.com/scadra/passbolt-rust-sdk)**: one Rust core, bindings for several languages.
 
 ### 🔐 In production
