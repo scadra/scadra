@@ -25,3 +25,8 @@ I build security tools, and the bridges that let AI agents use them safely.
 <a href="https://github.com/search?q=author%3Ascadra+type%3Apr+org%3AArize-ai&type=pullrequests"><img src="https://github.com/Arize-ai.png?size=96" width="44" height="44" alt="OpenInference (Arize)" title="OpenInference (Arize)"></a>&nbsp;
 <a href="https://github.com/search?q=author%3Ascadra+type%3Apr+org%3ACodeClarityCE&type=pullrequests"><img src="https://github.com/CodeClarityCE.png?size=96" width="44" height="44" alt="CodeClarity" title="CodeClarity"></a>
 </p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.shion.dev/api?username=scadra&amp;hide_border=true&amp;show_icons=true&amp;hide_rank=true&amp;theme=dark">
+  <img src="https://github-readme-stats.shion.dev/api?username=scadra&amp;hide_border=true&amp;show_icons=true&amp;hide_rank=true&amp;theme=default" alt="GitHub stats of scadra">
+</picture>
